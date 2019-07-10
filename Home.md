@@ -1,4 +1,4 @@
-# Welcome to the PolygonWD wiki!
+## Welcome to the PolygonWD wiki!
 
 ### Status: 
 [Inactive](http://www.polygonwd.com)
