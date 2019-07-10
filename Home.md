@@ -1,7 +1,7 @@
 # Welcome to the PolygonWD wiki!
 
 ### Status: 
-Inactive
+[Inactive](http://www.polygonwd.com)
 
 ### Programming Language:
 C#.
